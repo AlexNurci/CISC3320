@@ -1,0 +1,4 @@
+Homework 4 - Alexandru Nurci
+
+Performance: Threading execution time: 0.1869 seconds
+Multiprocessing execution time: 0.2448 seconds
