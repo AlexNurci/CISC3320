@@ -1,4 +1,4 @@
-from shell import Shell
+from scheduler import ScheduledShell
 
 if __name__ == '__main__':
-    Shell().run()
+    ScheduledShell().run()
