@@ -1,4 +1,4 @@
-from pipeline import PipelineShell
+from memory import MemoryShell
 
 if __name__ == '__main__':
-    PipelineShell().run()
+    MemoryShell().run()
