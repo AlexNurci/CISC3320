@@ -1,4 +1,4 @@
-from scheduler import ScheduledShell
+from pipeline import PipelineShell
 
 if __name__ == '__main__':
-    ScheduledShell().run()
+    PipelineShell().run()
